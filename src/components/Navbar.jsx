@@ -10,6 +10,7 @@ const Navbar = () => {
                 <li><Link to="/pricing">Pricing</Link></li>
                 <li><Link to="/login">Login</Link></li>
                 <li><Link to="/project">Project</Link></li>
+                <li><Link to="/service">Service</Link></li>
             </ul>
         </nav>
     )

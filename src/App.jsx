@@ -13,6 +13,7 @@ import ProtectedRoute from "./components/ProtectedRoute"
 // import Child1 from "./reduxConcept/Child1"
 // import Child2 from "./reduxConcept/Child2"
 import ProjectPractice from "./pages/ProjectPractice"
+import Service from "./pages/Service";
 
 const App = () => {
   return (
@@ -38,6 +39,7 @@ const App = () => {
           <Route path="premium" element={<PremiumPrice />} />
         </Route>
         <Route path="/project" element={<ProjectPractice />} />
+        <Route path="/service" element={<Service />} />
       </Routes>
     </div>
   )
